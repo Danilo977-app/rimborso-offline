@@ -1,4 +1,4 @@
-const CACHE = "rimborso-cache-v1";
+const CACHE = "rimborso-cache-v2";
 const ASSETS = [
   "./",
   "./index.html",
